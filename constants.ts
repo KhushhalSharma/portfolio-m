@@ -115,6 +115,6 @@ export const PROJECTS: ProjectItem[] = [
 export const SOCIALS: SocialLink[] = [
   { name: "Email", url: "mailto:19mansilaad@gmail.com", label: "19mansilaad@gmail.com" },
   { name: "LinkedIn", url: "https://linkedin.com/in/mansilaad", label: "linkedin/mansilaad" },
-  { name: "GitHub", url: "https://github.com/mansilaad", label: "github/mansilaad" },
+  { name: "GitHub", url: "https://www.linkedin.com/in/mansi-laad/", label: "github/mansilaad" },
   { name: "Phone", url: "tel:+919340076372", label: "+91 9340076372" }
 ];
